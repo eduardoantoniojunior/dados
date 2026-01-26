@@ -20,8 +20,7 @@ with DAG(
     def extrai_dados(data_interval_end):
         city = 'Curitiba'
         key  = 'S59YWTEH75Z5DWZTBYHANKSZG'
-
-        URL = join('https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/',
+        URL  = join('https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/',
                 f'{city}/{data_interval_end}/{ds_add(data_interval_end, 7)}?unitGroup=metric&include=days&key={key}&contentType=csv')
 
         dados = pd.read_csv(URL)
